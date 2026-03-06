@@ -1,0 +1,9 @@
+# FILE: backend/.gitignore
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+alembic/versions/*.py
+
+test_parser.py
